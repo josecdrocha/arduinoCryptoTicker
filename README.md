@@ -39,8 +39,3 @@ Os valores são obtidos via Python consumindo a API da Binance e enviados ao Ard
 | pyserial | Comunicação Serial |
 | Arduino IDE | Upload do sketch |
 | LiquidCrystal_I2C | Exibe no LCD |
-
----
-
-## 📦 Estrutura do projeto
-
